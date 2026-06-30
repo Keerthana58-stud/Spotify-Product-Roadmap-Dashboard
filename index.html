@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Product Roadmap — Smart AI Playlist Companion</title>
+  <meta name="description" content="A 3-month product roadmap dashboard for launching Spotify's Smart AI Playlist Companion feature, covering research, development, and launch phases." />
+  <meta name="keywords" content="Spotify, Product Roadmap, AI Playlist, Product Management, Smart AI Companion" />
+  <meta name="author" content="Chenna Keerthana" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar">
+  <div class="nav-brand">
+    <div class="nav-logo">🎵</div>
+    <span>SpotiRoad</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#overview" class="nav-link">Overview</a></li>
+    <li><a href="#vision" class="nav-link">Vision</a></li>
+    <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+    <li><a href="#moscow" class="nav-link">MoSCoW</a></li>
+    <li><a href="#sprints" class="nav-link">Sprints</a></li>
+    <li><a href="#milestones" class="nav-link">Milestones</a></li>
+    <li><a href="#kpis" class="nav-link">KPIs</a></li>
+  </ul>
+</nav>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-circle hero-circle-1"></div>
+  <div class="hero-circle hero-circle-2"></div>
+  <div class="hero-inner">
+    <div class="hero-badge fade-in">
+      <span class="hero-badge-dot"></span>
+      Product Roadmap · 2025
+    </div>
+    <h1 class="hero-title fade-in fade-delay-1">
+      Spotify<br/><span class="accent">Product Roadmap</span>
+    </h1>
+    <p class="hero-subtitle fade-in fade-delay-2">
+      Planning the launch of the <strong>Smart AI Playlist Companion</strong> over a three-month development cycle — from research to production release.
+    </p>
+    <a href="#roadmap" class="hero-btn fade-in fade-delay-3" id="explore-btn">
+      <span>🗺️</span> Explore Roadmap
+    </a>
+    <div class="hero-meta fade-in fade-delay-4">
+      <div class="hero-meta-item">
+        <span class="hero-meta-value">3</span>
+        <span class="hero-meta-label">Months</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-value">5</span>
+        <span class="hero-meta-label">Sprints</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-value">6</span>
+        <span class="hero-meta-label">Teams</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-value">MVP</span>
+        <span class="hero-meta-label">First</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECT OVERVIEW ===== -->
+<section id="overview">
+  <div class="section-tag">📋 Project Overview</div>
+  <h2 class="section-title">Smart <span>AI Playlist</span> Companion</h2>
+  <p class="section-subtitle">A context-aware feature that adapts your music to your mood, activity, and environment in real-time.</p>
+
+  <div class="overview-grid">
+    <div class="overview-card glass-card fade-in overview-main">
+      <div class="overview-label">Feature Name</div>
+      <div class="overview-value" style="font-size:1.3rem; margin-bottom:0.75rem; letter-spacing:-0.5px;">Smart AI Playlist Companion</div>
+      <div class="overview-label">Problem Statement</div>
+      <div class="overview-desc">Users want playlists that adapt dynamically to <strong style="color:#fff">mood, activity, weather, and energy levels</strong> rather than manually curating them every session. Current recommendation engines lack real-time context awareness.</div>
+    </div>
+
+    <div class="overview-card glass-card fade-in fade-delay-1">
+      <div class="overview-label">Goal</div>
+      <div class="overview-desc">Increase user engagement and listening time through <span style="color:var(--green);font-weight:600">context-aware recommendations</span> that feel personal and intelligent.</div>
+    </div>
+
+    <div class="overview-card glass-card fade-in fade-delay-2">
+      <div class="overview-label">Target Users</div>
+      <div class="target-users">
+        <span class="user-chip">🎓 Students</span>
+        <span class="user-chip">💼 Professionals</span>
+        <span class="user-chip">🏋️ Gym Users</span>
+        <span class="user-chip">✈️ Travelers</span>
+        <span class="user-chip">🎸 Music Enthusiasts</span>
+      </div>
+    </div>
+
+    <div class="overview-card glass-card fade-in fade-delay-3">
+      <div class="overview-label">Current Phase</div>
+      <div class="overview-value">Post Research & Competitive Analysis</div>
+      <div class="overview-desc" style="margin-top:0.5rem">Transitioning from discovery to planning with validated user insights and market data.</div>
+    </div>
+
+    <div class="overview-card glass-card fade-in fade-delay-4">
+      <div class="overview-label">Development Model</div>
+      <div class="overview-value">Agile · 5 Sprints</div>
+      <div class="overview-desc" style="margin-top:0.5rem">Iterative delivery across 3 months with bi-weekly sprint reviews and continuous stakeholder feedback.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCT VISION ===== -->
+<section id="vision">
+  <div class="section-tag">🔭 Product Vision</div>
+  <h2 class="section-title">Guiding <span>Principles</span></h2>
+  <p class="section-subtitle">The strategic foundation driving every decision from design to engineering.</p>
+
+  <div class="vision-grid">
+    <div class="vision-card glass-card fade-in">
+      <div class="vision-icon vision-icon-green">🌟</div>
+      <h3>Vision</h3>
+      <p>To make Spotify the most <strong style="color:#fff">context-intelligent</strong> music platform — where every song you hear feels handpicked for that exact moment, activity, and emotion.</p>
+    </div>
+
+    <div class="vision-card glass-card fade-in fade-delay-1">
+      <div class="vision-icon vision-icon-blue">🚀</div>
+      <h3>Mission</h3>
+      <p>Deliver an AI-powered companion that learns user behavior in real-time and generates <strong style="color:#fff">hyper-personalized playlists</strong> without any manual effort from the listener.</p>
+    </div>
+
+    <div class="vision-card glass-card fade-in fade-delay-2">
+      <div class="vision-icon vision-icon-purple">📈</div>
+      <h3>Business Goal</h3>
+      <p>Drive <strong style="color:#fff">+25% playlist engagement</strong>, extend average session length by 18%, and achieve a 70% feature adoption rate within 90 days of launch.</p>
+    </div>
+
+    <div class="vision-card glass-card fade-in fade-delay-3">
+      <div class="vision-icon vision-icon-orange">🎯</div>
+      <h3>Success Metrics</h3>
+      <div class="metric-row">
+        <span class="metric-badge">+25% Engagement</span>
+        <span class="metric-badge">+18% Listen Time</span>
+        <span class="metric-badge">4.7/5 Rating</span>
+        <span class="metric-badge">70% Adoption</span>
+        <span class="metric-badge">+15% Retention</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3-MONTH ROADMAP ===== -->
+<section id="roadmap">
+  <div class="section-tag">🗺️ 3-Month Roadmap</div>
+  <h2 class="section-title">Development <span>Timeline</span></h2>
+  <p class="section-subtitle">A structured sprint-based roadmap designed for incremental delivery and continuous validation.</p>
+
+  <div class="timeline">
+    <!-- Month 1 -->
+    <div class="timeline-card glass-card fade-in">
+      <div class="timeline-card-header">
+        <div class="timeline-dot-wrap">
+          <div class="timeline-dot">🔍</div>
+        </div>
+        <div class="timeline-month">Month 1 · Jan 2025</div>
+        <div class="timeline-title">Research &amp; Planning</div>
+      </div>
+      <div class="timeline-card-inner">
+        <ul class="timeline-tasks">
+          <li><span class="task-dot"></span>User Research &amp; Surveys</li>
+          <li><span class="task-dot"></span>Competitor Analysis</li>
+          <li><span class="task-dot"></span>Requirements Gathering</li>
+          <li><span class="task-dot"></span>Feature Prioritization</li>
+          <li><span class="task-dot"></span>UI Wireframes</li>
+          <li><span class="task-dot"></span>Technical Planning</li>
+        </ul>
+        <div class="timeline-milestone">🏁 Research Approved</div>
+      </div>
+    </div>
+
+    <!-- Month 2 -->
+    <div class="timeline-card glass-card fade-in fade-delay-2">
+      <div class="timeline-card-header">
+        <div class="timeline-dot-wrap">
+          <div class="timeline-dot">⚙️</div>
+        </div>
+        <div class="timeline-month">Month 2 · Feb 2025</div>
+        <div class="timeline-title">Development</div>
+      </div>
+      <div class="timeline-card-inner">
+        <ul class="timeline-tasks">
+          <li><span class="task-dot"></span>Recommendation Logic</li>
+          <li><span class="task-dot"></span>Mood Selection Module</li>
+          <li><span class="task-dot"></span>Activity Detection</li>
+          <li><span class="task-dot"></span>Playlist Generator</li>
+          <li><span class="task-dot"></span>Frontend Development</li>
+          <li><span class="task-dot"></span>Internal Testing</li>
+        </ul>
+        <div class="timeline-milestone">🏁 MVP Completed</div>
+      </div>
+    </div>
+
+    <!-- Month 3 -->
+    <div class="timeline-card glass-card fade-in fade-delay-4">
+      <div class="timeline-card-header">
+        <div class="timeline-dot-wrap">
+          <div class="timeline-dot">🚀</div>
+        </div>
+        <div class="timeline-month">Month 3 · Mar 2025</div>
+        <div class="timeline-title">Testing &amp; Launch</div>
+      </div>
+      <div class="timeline-card-inner">
+        <ul class="timeline-tasks">
+          <li><span class="task-dot"></span>User Testing (Beta)</li>
+          <li><span class="task-dot"></span>Bug Fixes &amp; Refinement</li>
+          <li><span class="task-dot"></span>Performance Optimization</li>
+          <li><span class="task-dot"></span>Marketing Preparation</li>
+          <li><span class="task-dot"></span>Documentation</li>
+          <li><span class="task-dot"></span>Production Release</li>
+        </ul>
+        <div class="timeline-milestone">🏁 Official Launch</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOSCOW ===== -->
+<section id="moscow">
+  <div class="section-tag">⚖️ MoSCoW Prioritization</div>
+  <h2 class="section-title">Feature <span>Priorities</span></h2>
+  <p class="section-subtitle">Categorizing features to guide the MVP scope and future release planning.</p>
+
+  <!-- Filter Buttons -->
+  <div class="moscow-filters">
+    <button class="moscow-filter-btn active" id="filter-all" data-filter="all" onclick="filterMoscow('all')">All</button>
+    <button class="moscow-filter-btn" id="filter-must" data-filter="must" onclick="filterMoscow('must')">Must Have</button>
+    <button class="moscow-filter-btn" id="filter-should" data-filter="should" onclick="filterMoscow('should')">Should Have</button>
+    <button class="moscow-filter-btn" id="filter-could" data-filter="could" onclick="filterMoscow('could')">Could Have</button>
+    <button class="moscow-filter-btn" id="filter-wont" data-filter="wont" onclick="filterMoscow('wont')">Won't Have</button>
+  </div>
+
+  <div class="moscow-grid" id="moscow-grid">
+    <!-- Must Have -->
+    <div class="moscow-col glass-card" data-priority="must" id="col-must">
+      <div class="moscow-col-header">✅ Must Have</div>
+      <div class="moscow-col-body">
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Mood Selection</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Activity Selection</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Playlist Generator</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Save Playlist</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Recommendation Engine</div>
+      </div>
+    </div>
+
+    <!-- Should Have -->
+    <div class="moscow-col glass-card" data-priority="should" id="col-should">
+      <div class="moscow-col-header">🔵 Should Have</div>
+      <div class="moscow-col-body">
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Weather Integration</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Listening History</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Recently Played Analysis</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Custom Playlist Editing</div>
+      </div>
+    </div>
+
+    <!-- Could Have -->
+    <div class="moscow-col glass-card" data-priority="could" id="col-could">
+      <div class="moscow-col-header">🟡 Could Have</div>
+      <div class="moscow-col-body">
+        <div class="moscow-item"><span class="moscow-item-dot"></span>AI Voice Assistant</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Calendar Integration</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Smartwatch Support</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Workout Detection</div>
+      </div>
+    </div>
+
+    <!-- Won't Have -->
+    <div class="moscow-col glass-card" data-priority="wont" id="col-wont">
+      <div class="moscow-col-header">🔴 Won't Have</div>
+      <div class="moscow-col-body">
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Social Music Rooms</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>VR Music Experience</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>AR Music Visualization</div>
+        <div class="moscow-item"><span class="moscow-item-dot"></span>Blockchain Music Rewards</div>
+        <div class="moscow-wont-note">⚠️ Not included in MVP due to timeline &amp; resource constraints.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SPRINT PLANNING ===== -->
+<section id="sprints">
+  <div class="section-tag">🏃 Sprint Planning</div>
+  <h2 class="section-title">Sprint <span>Breakdown</span></h2>
+  <p class="section-subtitle">Five focused sprints delivering value at each stage of the development lifecycle.</p>
+
+  <div class="sprints-grid">
+    <!-- Sprint 1 -->
+    <div class="sprint-card glass-card fade-in">
+      <div class="sprint-num">Sprint 01</div>
+      <div class="sprint-name">Research</div>
+      <div class="sprint-duration">⏱ Weeks 1–2</div>
+      <div class="sprint-section-title">Objectives</div>
+      <ul class="sprint-objectives">
+        <li>Define problem scope</li>
+        <li>Conduct user interviews</li>
+        <li>Analyze competitors</li>
+      </ul>
+      <div class="sprint-section-title">Deliverables</div>
+      <ul class="sprint-deliverables">
+        <li>Research Report</li>
+        <li>User Personas</li>
+        <li>Insights Document</li>
+      </ul>
+      <div class="sprint-bar"></div>
+    </div>
+
+    <!-- Sprint 2 -->
+    <div class="sprint-card glass-card fade-in fade-delay-1">
+      <div class="sprint-num">Sprint 02</div>
+      <div class="sprint-name">Design</div>
+      <div class="sprint-duration">⏱ Weeks 3–4</div>
+      <div class="sprint-section-title">Objectives</div>
+      <ul class="sprint-objectives">
+        <li>Create wireframes</li>
+        <li>Define UX flows</li>
+        <li>Design system setup</li>
+      </ul>
+      <div class="sprint-section-title">Deliverables</div>
+      <ul class="sprint-deliverables">
+        <li>Hi-fi Prototypes</li>
+        <li>Design System</li>
+        <li>Approval Sign-off</li>
+      </ul>
+      <div class="sprint-bar"></div>
+    </div>
+
+    <!-- Sprint 3 -->
+    <div class="sprint-card glass-card fade-in fade-delay-2">
+      <div class="sprint-num">Sprint 03</div>
+      <div class="sprint-name">Development</div>
+      <div class="sprint-duration">⏱ Weeks 5–8</div>
+      <div class="sprint-section-title">Objectives</div>
+      <ul class="sprint-objectives">
+        <li>Build core features</li>
+        <li>Integrate AI logic</li>
+        <li>Internal QA review</li>
+      </ul>
+      <div class="sprint-section-title">Deliverables</div>
+      <ul class="sprint-deliverables">
+        <li>Working MVP</li>
+        <li>API Integration</li>
+        <li>Dev Documentation</li>
+      </ul>
+      <div class="sprint-bar"></div>
+    </div>
+
+    <!-- Sprint 4 -->
+    <div class="sprint-card glass-card fade-in fade-delay-3">
+      <div class="sprint-num">Sprint 04</div>
+      <div class="sprint-name">Testing</div>
+      <div class="sprint-duration">⏱ Weeks 9–10</div>
+      <div class="sprint-section-title">Objectives</div>
+      <ul class="sprint-objectives">
+        <li>Beta user testing</li>
+        <li>Performance checks</li>
+        <li>Bug resolution</li>
+      </ul>
+      <div class="sprint-section-title">Deliverables</div>
+      <ul class="sprint-deliverables">
+        <li>QA Report</li>
+        <li>Optimized Build</li>
+        <li>Release Candidate</li>
+      </ul>
+      <div class="sprint-bar"></div>
+    </div>
+
+    <!-- Sprint 5 -->
+    <div class="sprint-card glass-card fade-in fade-delay-4">
+      <div class="sprint-num">Sprint 05</div>
+      <div class="sprint-name">Launch</div>
+      <div class="sprint-duration">⏱ Weeks 11–12</div>
+      <div class="sprint-section-title">Objectives</div>
+      <ul class="sprint-objectives">
+        <li>Production deployment</li>
+        <li>Marketing go-live</li>
+        <li>Monitor metrics</li>
+      </ul>
+      <div class="sprint-section-title">Deliverables</div>
+      <ul class="sprint-deliverables">
+        <li>Live Feature</li>
+        <li>Launch Comms</li>
+        <li>Post-Launch Report</li>
+      </ul>
+      <div class="sprint-bar"></div>
+    </div>
+  </div>
+
+  <!-- Team Responsibility Table -->
+  <h3 style="font-size:1.2rem; font-weight:800; margin-bottom:1.25rem; letter-spacing:-0.3px;">Team <span style="color:var(--green)">Responsibilities</span></h3>
+  <div class="resp-table-wrap fade-in">
+    <table class="resp-table">
+      <thead>
+        <tr>
+          <th>Role</th>
+          <th>Responsibilities</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">📋</span> Product Manager</span></td>
+          <td>Define roadmap, prioritize features, manage stakeholder communication, track KPIs, run sprint ceremonies</td>
+        </tr>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">🎨</span> UI Designer</span></td>
+          <td>Create wireframes &amp; hi-fi prototypes, maintain design system, conduct usability reviews, deliver UI assets</td>
+        </tr>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">💻</span> Frontend Developer</span></td>
+          <td>Implement UI components, integrate APIs, ensure responsive design, optimize performance metrics</td>
+        </tr>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">⚙️</span> Backend Engineer</span></td>
+          <td>Build recommendation engine, develop REST APIs, manage data pipelines, ensure scalability &amp; security</td>
+        </tr>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">🧪</span> QA Tester</span></td>
+          <td>Write test cases, conduct regression &amp; performance testing, report bugs, validate release candidates</td>
+        </tr>
+        <tr>
+          <td><span class="role-badge"><span class="role-icon">📣</span> Marketing Team</span></td>
+          <td>Prepare go-to-market strategy, create launch campaigns, manage social media, track adoption metrics</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== MILESTONES ===== -->
+<section id="milestones">
+  <div class="section-tag">🏆 Milestones</div>
+  <h2 class="section-title">Key <span>Checkpoints</span></h2>
+  <p class="section-subtitle">Five pivotal milestones charting the project's progress from research through official launch.</p>
+
+  <div class="milestones-grid">
+    <div class="milestone-card glass-card completed fade-in">
+      <div class="milestone-icon">🔍</div>
+      <div class="milestone-name">Research Complete</div>
+      <div class="milestone-date">End of Week 2</div>
+      <div class="milestone-status">✅ Completed</div>
+    </div>
+
+    <div class="milestone-card glass-card completed fade-in fade-delay-1">
+      <div class="milestone-icon">🖼️</div>
+      <div class="milestone-name">Wireframes Approved</div>
+      <div class="milestone-date">End of Week 4</div>
+      <div class="milestone-status">✅ Completed</div>
+    </div>
+
+    <div class="milestone-card glass-card upcoming fade-in fade-delay-2">
+      <div class="milestone-icon">⚡</div>
+      <div class="milestone-name">MVP Ready</div>
+      <div class="milestone-date">End of Week 8</div>
+      <div class="milestone-status">🔵 Upcoming</div>
+    </div>
+
+    <div class="milestone-card glass-card upcoming fade-in fade-delay-3">
+      <div class="milestone-icon">🧪</div>
+      <div class="milestone-name">Beta Testing</div>
+      <div class="milestone-date">End of Week 10</div>
+      <div class="milestone-status">🔵 Upcoming</div>
+    </div>
+
+    <div class="milestone-card glass-card upcoming fade-in fade-delay-4">
+      <div class="milestone-icon">🚀</div>
+      <div class="milestone-name">Official Launch</div>
+      <div class="milestone-date">End of Week 12</div>
+      <div class="milestone-status">🔵 Upcoming</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RISKS ===== -->
+<section id="risks">
+  <div class="section-tag">⚠️ Risk Analysis</div>
+  <h2 class="section-title">Identified <span>Risks</span></h2>
+  <p class="section-subtitle">Proactively identifying and mitigating potential blockers before they impact delivery.</p>
+
+  <div class="risks-grid">
+    <div class="risk-card glass-card fade-in">
+      <div class="risk-header">
+        <div class="risk-icon-wrap">⏳</div>
+        <span class="risk-impact impact-high">High Impact</span>
+      </div>
+      <div class="risk-name">Delayed Development</div>
+      <div class="risk-desc">Technical complexity of the AI recommendation engine could exceed estimated sprint capacity and push back the MVP delivery date.</div>
+      <div class="risk-mitigation-label">Mitigation Strategy</div>
+      <div class="risk-mitigation">Adopt modular development approach; scope-cut non-critical features; add buffer time in sprint 3; schedule bi-weekly stakeholder syncs.</div>
+    </div>
+
+    <div class="risk-card glass-card fade-in fade-delay-1">
+      <div class="risk-header">
+        <div class="risk-icon-wrap">📉</div>
+        <span class="risk-impact impact-high">High Impact</span>
+      </div>
+      <div class="risk-name">Low User Adoption</div>
+      <div class="risk-desc">Users may not understand or trust AI-generated playlists, leading to low feature engagement and poor retention post-launch.</div>
+      <div class="risk-mitigation-label">Mitigation Strategy</div>
+      <div class="risk-mitigation">Run in-app onboarding tutorials; collect early feedback during beta; run A/B tests on UI copy; partner with marketing for awareness campaigns.</div>
+    </div>
+
+    <div class="risk-card glass-card fade-in fade-delay-2">
+      <div class="risk-header">
+        <div class="risk-icon-wrap">🐢</div>
+        <span class="risk-impact impact-medium">Medium Impact</span>
+      </div>
+      <div class="risk-name">Performance Issues</div>
+      <div class="risk-desc">Real-time AI processing and activity detection may introduce latency or cause battery drain on mobile devices, degrading UX.</div>
+      <div class="risk-mitigation-label">Mitigation Strategy</div>
+      <div class="risk-mitigation">Implement edge caching and batch processing; profile performance from sprint 3; set strict SLAs; test on low-end devices early.</div>
+    </div>
+
+    <div class="risk-card glass-card fade-in fade-delay-3">
+      <div class="risk-header">
+        <div class="risk-icon-wrap">🎯</div>
+        <span class="risk-impact impact-medium">Medium Impact</span>
+      </div>
+      <div class="risk-name">Recommendation Accuracy</div>
+      <div class="risk-desc">The AI model may generate irrelevant or repetitive playlists, especially for new users with limited listening history data.</div>
+      <div class="risk-mitigation-label">Mitigation Strategy</div>
+      <div class="risk-mitigation">Use cold-start fallbacks with genre preferences; train model on anonymized aggregate data; allow manual overrides; collect explicit feedback signals.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KPI DASHBOARD ===== -->
+<section id="kpis">
+  <div class="section-tag">📊 KPI Dashboard</div>
+  <h2 class="section-title">Success <span>Metrics</span></h2>
+  <p class="section-subtitle">Sample projections representing our 90-day post-launch performance targets.</p>
+
+  <div class="kpi-grid">
+    <div class="kpi-card glass-card fade-in">
+      <div class="kpi-icon">🎯</div>
+      <div class="kpi-value" id="kpi-adoption">0%</div>
+      <div class="kpi-label">Target Adoption Rate</div>
+      <div class="kpi-trend">↑ Within 90 days</div>
+    </div>
+
+    <div class="kpi-card glass-card fade-in fade-delay-1">
+      <div class="kpi-icon">🎶</div>
+      <div class="kpi-value" id="kpi-engagement">+0%</div>
+      <div class="kpi-label">Playlist Engagement</div>
+      <div class="kpi-trend">↑ vs. Baseline</div>
+    </div>
+
+    <div class="kpi-card glass-card fade-in fade-delay-2">
+      <div class="kpi-icon">⏱️</div>
+      <div class="kpi-value" id="kpi-listening">+0%</div>
+      <div class="kpi-label">Listening Time Increase</div>
+      <div class="kpi-trend">↑ Avg. Session Length</div>
+    </div>
+
+    <div class="kpi-card glass-card fade-in fade-delay-3">
+      <div class="kpi-icon">⭐</div>
+      <div class="kpi-value" id="kpi-satisfaction">0.0</div>
+      <div class="kpi-label">User Satisfaction Score</div>
+      <div class="kpi-trend">↑ Out of 5.0</div>
+    </div>
+
+    <div class="kpi-card glass-card fade-in fade-delay-4">
+      <div class="kpi-icon">🔄</div>
+      <div class="kpi-value" id="kpi-retention">+0%</div>
+      <div class="kpi-label">User Retention Boost</div>
+      <div class="kpi-trend">↑ Monthly Active Users</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPENDENCY DIAGRAM ===== -->
+<section id="dependency">
+  <div class="section-tag">🔗 Feature Dependency</div>
+  <h2 class="section-title">Development <span>Flow</span></h2>
+  <p class="section-subtitle">The critical path connecting every phase — each stage gates the next.</p>
+
+  <div class="dep-flow fade-in">
+    <div class="dep-node">
+      <div class="dep-box dep-1">
+        <span class="dep-icon">🔍</span>
+        Research
+      </div>
+      <div class="dep-label">Month 1 · Week 1–2</div>
+    </div>
+
+    <div class="dep-arrow"></div>
+
+    <div class="dep-node">
+      <div class="dep-box dep-2">
+        <span class="dep-icon">🎨</span>
+        Design
+      </div>
+      <div class="dep-label">Month 1 · Week 3–4</div>
+    </div>
+
+    <div class="dep-arrow"></div>
+
+    <div class="dep-node">
+      <div class="dep-box dep-3">
+        <span class="dep-icon">⚙️</span>
+        Development
+      </div>
+      <div class="dep-label">Month 2 · Week 5–8</div>
+    </div>
+
+    <div class="dep-arrow"></div>
+
+    <div class="dep-node">
+      <div class="dep-box dep-4">
+        <span class="dep-icon">🧪</span>
+        Testing
+      </div>
+      <div class="dep-label">Month 3 · Week 9–10</div>
+    </div>
+
+    <div class="dep-arrow"></div>
+
+    <div class="dep-node">
+      <div class="dep-box dep-5">
+        <span class="dep-icon">🚀</span>
+        Launch
+      </div>
+      <div class="dep-label">Month 3 · Week 11–12</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DELIVERABLES ===== -->
+<section id="deliverables">
+  <div class="section-tag">📦 Deliverables</div>
+  <h2 class="section-title">Project <span>Outputs</span></h2>
+  <p class="section-subtitle">All key artifacts and documents produced throughout this product planning engagement.</p>
+
+  <div class="deliverables-grid">
+    <div class="deliverable-card glass-card fade-in">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Product Roadmap</div>
+        <div class="deliverable-desc">A structured 3-month development plan with timelines, owners, and dependencies clearly mapped.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-1">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">MoSCoW Prioritization</div>
+        <div class="deliverable-desc">Feature classification into Must, Should, Could, and Won't Have categories for MVP scoping.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-2">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Sprint Plan</div>
+        <div class="deliverable-desc">Five two-week sprints with defined objectives, deliverables, and assigned team responsibilities.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-3">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Timeline</div>
+        <div class="deliverable-desc">Visual month-by-month development timeline showing phase progression and key milestones.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-1">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Milestones</div>
+        <div class="deliverable-desc">Five critical checkpoints from Research Complete through Official Launch with completion status.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-2">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Risk Analysis</div>
+        <div class="deliverable-desc">Four identified risks with impact ratings and concrete mitigation strategies to protect delivery.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-3">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">KPI Framework</div>
+        <div class="deliverable-desc">Five measurable success metrics with 90-day post-launch targets and baseline comparisons.</div>
+      </div>
+    </div>
+
+    <div class="deliverable-card glass-card fade-in fade-delay-4">
+      <div class="deliverable-check">✓</div>
+      <div>
+        <div class="deliverable-title">Launch Strategy</div>
+        <div class="deliverable-desc">Go-to-market plan including beta rollout, marketing campaigns, and post-launch monitoring framework.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONCLUSION ===== -->
+<section id="conclusion">
+  <div class="section-tag">💡 Conclusion</div>
+  <h2 class="section-title" style="text-align:center">Structured Planning,<br/><span>Incremental Value</span></h2>
+
+  <div class="conclusion-card glass-card fade-in" style="margin-top:2rem">
+    <p>
+      This product roadmap demonstrates how <span class="conclusion-highlight">structured, milestone-driven planning</span> significantly reduces project risk and enables cross-functional teams to deliver value at every stage of the development lifecycle — rather than waiting until final delivery to validate assumptions.
+    </p>
+    <p>
+      By adopting an <span class="conclusion-highlight">Agile sprint model with MoSCoW prioritization</span>, the Smart AI Playlist Companion roadmap ensures that the most impactful features — mood selection, activity detection, and the core recommendation engine — are built and validated first. This MVP-first approach means users receive genuine value in Month 3 while the team continues iterating on advanced capabilities.
+    </p>
+    <p>
+      The <span class="conclusion-highlight">advanced AI capabilities</span> — such as voice assistance, smartwatch integration, and calendar sync — are deliberately deferred to future releases. This is not a limitation; it is a deliberate product strategy that protects quality, manages team capacity, and ensures each feature ships with the attention it deserves.
+    </p>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-logo">🎵</div>
+  <div class="footer-name">Chenna Keerthana</div>
+  <div class="footer-role">Product Management Intern</div>
+  <div class="footer-org">SkillCraft Technology</div>
+  <div class="footer-divider"></div>
+  <div class="footer-copy">© 2025 Spotify Product Roadmap — Smart AI Playlist Companion · All rights reserved</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
